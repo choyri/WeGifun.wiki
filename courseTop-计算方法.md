@@ -1,4 +1,4 @@
-所处位置：[/pages/index/index.js](/pages/index/index.js#L6)
+所处位置：[/pages/index/index.js](https://github.com/choyri/WeGifun/blob/master/pages/index/index.js#L6)
 
 每个课程块的高度为 200 rpx。
 
@@ -16,4 +16,4 @@
 
 ## 示例
 
-<a href="http://ws1.sinaimg.cn/large/6055e6d6gy1fgh61udtiej20u01fejug.jpg" target="_blank"><img src="http://ws1.sinaimg.cn/large/6055e6d6gy1fgh61udtiej20u01fejug.jpg" width="600" alt="示例"></a>
+<a href="http://ws1.sinaimg.cn/large/6055e6d6gy1fgh61udtiej20u01fejug.jpg"><img src="http://ws1.sinaimg.cn/large/6055e6d6gy1fgh61udtiej20u01fejug.jpg" width="600" alt="示例"></a>
