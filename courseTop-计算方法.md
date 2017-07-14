@@ -1,3 +1,11 @@
+**2017-07-14 更新**
+
+所有间隔改为 10 rpx，因为 15 rpx 得增加额外的计算（[参见](https://github.com/choyri/WeGifun/commit/2f6afdaa76ad64b0c976d9cd91715ea2ee1edde0#diff-31b38b31c9b382493fc5dbcd24fdc6e7R126)），太麻烦了。
+
+以下仅供存档。
+
+***
+
 所处位置：[/pages/index/index.js](https://github.com/choyri/WeGifun/blob/master/pages/index/index.js#L6)
 
 每个课程块的高度为 200 rpx。
